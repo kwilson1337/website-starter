@@ -1,9 +1,11 @@
 <template>
-    <Navigation />
-    <div class="kw-layout-default">
-        <slot/>
-    </div>
-    <Footer />
+    <main>
+        <Navigation />
+        <div class="kw-layout-default">
+            <slot/>
+        </div>
+        <Footer />
+    </main>    
 </template>
 
 <script setup>

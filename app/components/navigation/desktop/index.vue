@@ -7,7 +7,7 @@
                         <img :src="constants.websiteLogo().url" :alt="constants.websiteLogo().alt">
                     </NuxtLink>
                 </div>
-                <div class="kw-desktop-nav__links">
+                <nav class="kw-desktop-nav__links">
                     <template v-for="(link, index) in constants.websiteNavigation()" :key="link.title">
                         <div class="kw-desktop-nav__top-link">
                             <NuxtLink
@@ -24,7 +24,7 @@
                             />
                         </div>
                     </template>
-                </div>
+                </nav>
             </div>
        </Container>
     </header>

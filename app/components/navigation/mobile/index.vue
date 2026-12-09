@@ -8,7 +8,7 @@
           </NuxtLink>
         </div>
         <div class="kw-mobile-navigation__action" :class="{ '--active' : menuOpen }">
-          <button @click="toggleBurger">
+          <button aria-label="toggle mobile menu" @click="toggleBurger">
             <span v-for="num in 3" :key="num"/>
           </button>
         </div>

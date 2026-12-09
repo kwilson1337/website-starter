@@ -1,6 +1,6 @@
 <template>
     <div class="kw-mobile-menu-recursive">
-        <div class="kw-mobile-menu-recursive__inner" role="menu">
+        <nav class="kw-mobile-menu-recursive__inner" role="menu">            
             <div
                 v-for="link in navigation"
                 :key="link.title"
@@ -42,7 +42,7 @@
                     </div>
                 </Transition>
             </div>
-        </div>
+        </nav>
     </div>
 </template>
 
